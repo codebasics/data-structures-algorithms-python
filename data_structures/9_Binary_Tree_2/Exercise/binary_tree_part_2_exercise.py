@@ -61,7 +61,7 @@ class BinarySearchTreeNode:
             elif self.left is None:
                 return self.right
             elif self.right is None:
-                return self.right
+                return self.left
 
             max_val = self.left.find_max()
             self.data = max_val
